@@ -1,14 +1,33 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
+
 :root {
   font-family: 'DM Sans', sans-serif;
-  color: #f5f5f5;
-  background: #101214;
+  color: #263238;
+  background: #ffffff;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   scroll-behavior: smooth;
+
+  --primary: #d97832;
+  --primary-hover: #bd5e20;
+  --heading: #202b33;
+  --text: #58636b;
+  --muted: #77838b;
+  --background: #ffffff;
+  --section-bg: #f4f6f7;
+  --card-bg: #ffffff;
+  --border: #e1e6e9;
 }
+ 
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #ffffff;
+  color: #263238;
+}
+
 
 * {
   margin: 0;
@@ -33,4 +52,332 @@ a {
 
 button {
   font: inherit;
+}
+
+/* =================================
+   STEELBIRD - LIGHT THEME
+================================= */
+
+.navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e9ec;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.brand {
+  color: #202b33;
+}
+
+.brand small {
+  color: #77838b;
+}
+
+.nav-links a {
+  color: #46535b;
+}
+
+.nav-links a:hover {
+  color: #d97832;
+}
+
+.menu-toggle {
+  color: #202b33;
+}
+
+.nav-links .nav-quote {
+  background: #d97832;
+  color: #ffffff;
+}
+
+/* HERO */
+
+.hero-section {
+  background:
+    radial-gradient(circle at 85% 30%, #fce9da, transparent 35%),
+    linear-gradient(110deg, #ffffff, #f1f4f5);
+}
+
+.hero-section::after {
+  color: rgba(32,43,51,0.04);
+}
+
+.hero-overlay {
+  background-image: repeating-linear-gradient(
+    125deg,
+    transparent,
+    transparent 80px,
+    rgba(32,43,51,0.025) 81px,
+    transparent 82px
+  );
+}
+
+.hero-content h1 {
+  color: #202b33;
+}
+
+.hero-content h1 span {
+  color: #d97832;
+}
+
+.hero-content p {
+  color: #58636b;
+}
+
+.hero-tag {
+  color: #c36527;
+}
+
+.hero-tag span {
+  background: #d97832;
+  box-shadow: none;
+}
+
+.secondary-btn {
+  border: 1px solid #9ba5ab;
+  color: #263238;
+}
+
+.secondary-btn:hover {
+  border-color: #d97832;
+  color: #d97832;
+}
+
+.hero-location {
+  color: #66737b;
+}
+
+.hero-bottom {
+  color: #77838b;
+}
+
+/* COMMON SECTIONS */
+
+.section-heading h2 {
+  color: #202b33;
+}
+
+.section-heading p {
+  color: #66737b;
+}
+
+.section-label {
+  color: #c36527;
+}
+
+/* ABOUT */
+
+.about-section {
+  background: #f4f6f7;
+}
+
+.about-image-box {
+  background: linear-gradient(135deg, #e3e8eb, #cbd3d8);
+  border: 1px solid #cbd3d8;
+}
+
+.steel-decoration {
+  color: #77838b;
+  text-shadow: none;
+}
+
+.about-image-box p {
+  color: #58636b;
+}
+
+.about-content h2 {
+  color: #202b33;
+}
+
+.about-content > p {
+  color: #58636b;
+}
+
+.about-points div {
+  border-bottom: 1px solid #dce2e5;
+}
+
+.about-points p {
+  color: #34434b;
+}
+
+/* SERVICES */
+
+.services-section {
+  background: #ffffff;
+}
+
+.service-card {
+  background: #ffffff;
+  border: 1px solid #e1e6e9;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.service-card:hover {
+  background: #fffaf6;
+  border-color: #d97832;
+}
+
+.service-card h3 {
+  color: #202b33;
+}
+
+.service-card p {
+  color: #66737b;
+}
+
+.service-number {
+  color: #9ba5ab;
+}
+
+/* PROJECTS */
+
+.projects-section {
+  background: #f4f6f7;
+}
+
+.project-card {
+  background: #ffffff;
+  border: 1px solid #e1e6e9;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.project-info h3 {
+  color: #202b33;
+}
+
+.project-info p {
+  color: #66737b;
+}
+
+.filter-btn {
+  border-color: #cbd3d8;
+  color: #58636b;
+  background: #ffffff;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #d97832;
+  border-color: #d97832;
+  color: #ffffff;
+}
+
+/* WHY CHOOSE US */
+
+.why-section {
+  background: #ffffff;
+}
+
+.why-card {
+  background: #f7f8f9;
+  border: 1px solid #e1e6e9;
+}
+
+.why-card h3 {
+  color: #202b33;
+}
+
+.why-card p {
+  color: #66737b;
+}
+
+.why-banner {
+  background: linear-gradient(110deg, #e9edef, #f7f8f9);
+  border-left: 4px solid #d97832;
+}
+
+.why-banner h3 {
+  color: #202b33;
+}
+
+/* CONTACT */
+
+.contact-section {
+  background: #f4f6f7;
+}
+
+.contact-details h3,
+.contact-form h3 {
+  color: #202b33;
+}
+
+.contact-details > p {
+  color: #66737b;
+}
+
+.contact-item > span {
+  color: #d97832;
+  background: #ffffff;
+}
+
+.contact-item strong {
+  color: #202b33;
+}
+
+.contact-item p {
+  color: #66737b;
+}
+
+.contact-form {
+  background: #ffffff;
+  border: 1px solid #e1e6e9;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+}
+
+.contact-form label {
+  color: #46535b;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  background: #f8f9fa;
+  border: 1px solid #dce2e5;
+  color: #202b33;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: #d97832;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #e9edef;
+}
+
+.footer-brand {
+  color: #202b33;
+}
+
+.footer-brand small {
+  color: #66737b;
+}
+
+.footer-content > p {
+  color: #58636b;
+}
+
+.footer-links a,
+.footer-bottom a {
+  color: #46535b;
+}
+
+.footer-bottom {
+  border-top: 1px solid #cbd3d8;
+}
+
+.footer-bottom p {
+  color: #66737b;
+}
+
+/* MOBILE MENU */
+
+@media (max-width: 850px) {
+  .nav-links {
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  }
 }

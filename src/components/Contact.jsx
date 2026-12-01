@@ -72,17 +72,11 @@ Project Details: ${form.message}
               <span>☎</span>
               <div>
                 <strong>Phone / WhatsApp</strong>
-                <p>Contact number to be updated</p>
+                <p>9500701516</p>
               </div>
             </div>
 
-            <div className="contact-item">
-              <span>✉</span>
-              <div>
-                <strong>Email</strong>
-                <p>Email address to be updated</p>
-              </div>
-            </div>
+          
 
           </div>
 

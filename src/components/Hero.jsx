@@ -1,10 +1,19 @@
 
+
+import logo from "../assets/images/logo.png";
+
 function Hero() {
   return (
     <section className="hero-section" id="home">
       <div className="hero-overlay"></div>
 
       <div className="hero-content">
+        <img
+          src={logo}
+          alt="Steelbird Logo"
+          className="hero-logo"
+        />
+
         <div className="hero-tag">
           <span></span>
           STAINLESS STEEL FABRICATION

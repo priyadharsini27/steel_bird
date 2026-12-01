@@ -140,6 +140,12 @@
   font-weight: 700;
   margin-bottom: 28px;
 }
+.hero-logo {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 25px;
+}
 
 .hero-tag span {
   width: 8px;

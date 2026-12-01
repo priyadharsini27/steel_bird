@@ -3,30 +3,44 @@ const services = [
   {
     number: "01",
     icon: "▤",
-    title: "SS Fabrication",
+    title: "SS & MS Fabrication",
     description:
-      "Stainless steel fabrication solutions designed around project requirements."
+      "Stainless steel and mild steel fabrication solutions for different project requirements."
   },
   {
     number: "02",
-    icon: "⚙",
-    title: "Custom Metal Work",
+    icon: "⌂",
+    title: "Roofing Works",
     description:
-      "Custom fabrication work based on customer designs and specifications."
+      "Roofing fabrication and structural solutions designed to suit project requirements."
   },
   {
     number: "03",
-    icon: "⌁",
-    title: "Welding Solutions",
+    icon: "◇",
+    title: "Pergola Works",
     description:
-      "Welding and metal joining work with attention to finishing and quality."
+      "Custom pergola fabrication to enhance outdoor spaces with functional structures."
   },
   {
     number: "04",
-    icon: "◇",
-    title: "Fabrication Finishing",
+    icon: "▥",
+    title: "SS & MS Gate Works",
     description:
-      "Finishing-focused fabrication work for a clean and professional appearance."
+      "Stainless steel and mild steel gate fabrication based on customer designs."
+  },
+  {
+    number: "05",
+    icon: "⚙",
+    title: "Fire Pipeline Works",
+    description:
+      "Fire pipeline installation and related fabrication work for project requirements."
+  },
+  {
+    number: "06",
+    icon: "☀",
+    title: "Solar Works",
+    description:
+      "Solar-related structural fabrication and support work."
   }
 ];
 
@@ -43,8 +57,8 @@ function Services() {
           </h2>
 
           <p>
-            Stainless steel fabrication solutions
-            with quality and precision.
+            Steel fabrication and project solutions
+            for residential, commercial and industrial requirements.
           </p>
         </div>
 
@@ -53,7 +67,10 @@ function Services() {
             <div className="service-card" key={service.number}>
 
               <div className="service-top">
-                <span className="service-icon">{service.icon}</span>
+                <span className="service-icon">
+                  {service.icon}
+                </span>
+
                 <span className="service-number">
                   {service.number}
                 </span>
